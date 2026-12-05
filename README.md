@@ -1,8 +1,4 @@
 
-<p align="center">
-  <em>CS @ University of Bucharest</em><br>
-  <em>Kernel Engineer @ NXP Semiconductors</em>
-</p>
 
 <p align="center">
   <a href="https://ursus161.github.io"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=github&logoColor=white" /></a>
